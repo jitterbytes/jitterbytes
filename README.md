@@ -2,7 +2,7 @@
 
 ![C](https://img.shields.io/badge/C-Language-blue)  ![AVR](https://img.shields.io/badge/AVR-Microcontroller-red)  
  
-Starting something new, currently learning **AVR Bare Metal Programming** and exploring the world of embedded systems one register at a time.  
+Starting something new, currently learning `AVR Bare Metal Programming` and exploring the world of embedded systems one register at a time.  
 
 I’m also documenting my learning journey through blogs, projects, and experiments. 
 
