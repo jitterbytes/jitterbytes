@@ -6,12 +6,12 @@ Starting something new, currently learning **AVR Bare Metal Programming** and ex
 
 I’m also documenting my learning journey through blogs, projects, and experiments. 
 
-## 📝 Blog
+## 📝 𝙱𝚕𝚘𝚐 
 Check out my blog where I write about embedded systems, AVR programming, and low-level development:  
 
 🔗 https://bitstosystems.hashnode.dev/
 
-## 📫 Connect with Me 
+## 📫 𝙲𝚘𝚗𝚗𝚎𝚌𝚝 𝚠𝚒𝚝𝚑 𝙼𝚎  
 - 📧 [Mail](sarveshsant089@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/sarveshsant089/)
 - 🌐 [Portfolio](https://jitterbytes.github.io/portfolio/)
