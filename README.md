@@ -1,6 +1,8 @@
 ## **𝙷𝚒, 𝙸'𝚖 𝙹𝚒𝚝𝚝𝚎𝚛𝚋𝚢𝚝𝚎𝚜** 
 
-![C](https://img.shields.io/badge/C-Language-blue)  ![AVR](https://img.shields.io/badge/AVR-Microcontroller-red)  
+![C](https://img.shields.io/badge/C-Language-blue?style=flat)
+![AVR](https://img.shields.io/badge/AVR-Microcontroller-red?style=flat)
+![Learning](https://img.shields.io/badge/Learning-AVR%20Bare%20Metal-darkgreen?style=flat)
  
 Starting something new, currently learning `AVR Bare Metal Programming` and exploring the world of embedded systems one register at a time.  
 
