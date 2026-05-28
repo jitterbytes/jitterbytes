@@ -12,7 +12,7 @@ Check out my blog where I write about embedded systems, AVR programming, and low
 🔗 https://bitstosystems.hashnode.dev/
 
 ## 📫 𝙲𝚘𝚗𝚗𝚎𝚌𝚝 𝚠𝚒𝚝𝚑 𝙼𝚎  
-- 📧 [Mail](sarveshsant089@gmail.com)
+- 📧 sarveshsant089@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/sarveshsant089/)
 - 🌐 [Portfolio](https://jitterbytes.github.io/portfolio/)
  
