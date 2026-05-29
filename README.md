@@ -1,4 +1,4 @@
-## **𝙷𝚒, 𝙸'𝚖 𝙹𝚒𝚝𝚝𝚎𝚛𝚋𝚢𝚝𝚎𝚜** 
+# **𝙷𝚒, 𝙸'𝚖 𝙹𝚒𝚝𝚝𝚎𝚛𝚋𝚢𝚝𝚎𝚜** 
 
 ![C](https://img.shields.io/badge/C-Language-blue?style=flat)
 ![AVR](https://img.shields.io/badge/AVR-Microcontroller-red?style=flat)
