@@ -16,5 +16,5 @@ Check out my blog where I write about embedded systems, AVR programming, and low
 ## 📫 𝙲𝚘𝚗𝚗𝚎𝚌𝚝 𝚠𝚒𝚝𝚑 𝙼𝚎  
 - 📧 sarveshsant089@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/sarveshsant089/)
-- 🌐 [Portfolio](https://jitterbytes.github.io/portfolio/)
- 
+<!--  🌐 [Portfolio](https://jitterbytes.github.io/portfolio/) -->
+<!-- This is a single-line comment  
