@@ -2,7 +2,7 @@
 
 ![C](https://img.shields.io/badge/Language-C-blue?style=flat)
 ![Embedded Systems](https://img.shields.io/badge/Domain-Embedded%20Systems-orange?style=flat)
-![Lerning](https://img.shields.io/badge/Currently%20Learning-AVR%20Bare%20Metal-green?style=flat)  
+![Learning](https://img.shields.io/badge/Currently%20Building-JitterDeck-green?style=flat)  
  
 Starting something new, currently learning `AVR Bare Metal Programming` and exploring the world of embedded systems one register at a time. 
 
